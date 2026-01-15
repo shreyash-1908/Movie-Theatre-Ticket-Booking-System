@@ -136,3 +136,12 @@ MySQL schema design
 CLI-based application development
 
 
+-----
+## 🎥 Project Demo Video
+
+Due to GitHub file size limitations, the project execution video is hosted on Google Drive.
+
+🔗 **Video Link:**  
+https://drive.google.com/file/d/17W3FtPDTfIkznAkrrMILPgVtcB7grzrW/view?usp=drive_link
+
+
