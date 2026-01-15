@@ -2,7 +2,6 @@ package com.moviebooking.dao;
 
 import com.moviebooking.model.Admin;
 import com.moviebooking.util.DBUtil;
-
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
@@ -10,7 +9,7 @@ import java.sql.SQLException;
 
 public class AdminDAO {
     public Admin findByEmailAndPassword(String email, String password) throws SQLException {
-        String sql = "SELECT * FROM admins WHERE email=? AND password=?";
+                String sql = "SELECT * FROM admin WHERE email=? AND password=?";
         try (Connection c = DBUtil.getConnection();
              PreparedStatement ps = c.prepareStatement(sql)) {
             ps.setString(1,email);
